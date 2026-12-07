@@ -1,12 +1,13 @@
 cask "pasteback" do
-  version "0.1.0"
-  sha256 "1b8ba447ca2169a9b949c9812b8c25edb61f661c516fd31dc06db6cc25dd4958"
+  version "0.2.0"
+  sha256 "2d11a00636117b4dd17f2c0af5f4e626f7cea224bc1892f5f57cbe6a265e16ce"
 
   url "https://github.com/srq95/pasteback/releases/download/v#{version}/PasteBack-#{version}.dmg"
   name "PasteBack"
   desc "Clipboard history on a hotkey, like Windows' Win+V"
   homepage "https://github.com/srq95/pasteback"
 
+  auto_updates true
   depends_on macos: :sonoma
 
   app "PasteBack.app"
