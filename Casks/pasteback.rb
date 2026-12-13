@@ -1,6 +1,6 @@
 cask "pasteback" do
-  version "0.3.0"
-  sha256 "46c1d679cba384d751813174f82c44e98560f57031d8be375f612e4a313adc89"
+  version "0.3.1"
+  sha256 "9b1bd118b645781cd692c0ba3ea82a8e92436791eea49c2d6e419c09fb61bd38"
 
   url "https://github.com/srq95/pasteback/releases/download/v#{version}/PasteBack-#{version}.dmg"
   name "PasteBack"
